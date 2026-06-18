@@ -1,0 +1,16 @@
+{
+  "device": {
+    "id": "abc123",
+    "type": "sensor"
+  },
+  "timestamp": "2024-06-18T00:00:00.000Z",
+  "country": "US",
+  "city": "NewYork",
+  "area": "Manhattan",
+  "factory": "FactoryA",
+  "section": "Section1",
+  "data": {
+    "status": "active",
+    "temperature": 72.5
+  }
+}

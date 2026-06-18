@@ -1,0 +1,8 @@
+{
+  "deviceID": "abc123",
+  "deviceType": "sensor",
+  "timestamp": 1718668800000,
+  "location": "US/NewYork/Manhattan/FactoryA/Section1",
+  "operationStatus": "active",
+  "temp": 72.5
+}
